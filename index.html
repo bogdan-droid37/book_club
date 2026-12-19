@@ -1,0 +1,157 @@
+<!-- Задание 11: Сайт для книжного клуба
+Привет! Для нашего клуба книг нужен сайт. Главная с карточками книг (обложка, автор, жанр). Детальная страница с
+рецензией, цитатами и обсуждением. Хэдер: Главная, Книги, Обсуждения, Контакты. Футер с рекомендациями. Цвета книжные,
+коричневые. -->
+
+
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ultra site</title>
+    <!-- Шрифт из Google Fonts - выбери под стиль темы -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo-link">
+                <img src="images/logo.png" alt="Логотип" class="logo">
+            </a>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <!-- Пункты меню из ТЗ -->
+                    <li><a href="index.html" class="nav-link active">Главная</a></li>
+                    <li><a href="#" class="nav-link">Книги</a></li>
+                    <li><a href="#" class="nav-link">Контакты</a></li>
+
+                    <li class="dropdown">
+                        <a href="#" class="nav-link">Обсуждения</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="post_1.html">Герой нашего времени</a></li>
+                            <li><a href="post_2.html">Цветы для Элджернона</a></li>
+                            <li><a href="post_3.html">Отцы и дети</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Литературный Клуб</h1>
+            <p>Наш сайт литературного клуба содержит различную информацию из мира книг.</p>
+        </section>
+
+        <section class="cards-section">
+            <div class="cards">
+
+                <div class="card">
+                    <img src="images/item1.jpg" alt="Описание 1">
+                    <div class="card-body">
+                        <h3>
+                            <li>автор: М. Ю. Лермонтов</li>
+                            <li>жанр: роман</li>
+                        </h3>
+                        <p></p>
+                        <!-- Дополнительная строка из ТЗ (цена, дата, уровень) -->
+                        <p class="card-meta"></p>
+                        <a href="post_1.html" class="card-btn">Доп. информация</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="images/item2.jpg" alt="Описание 2">
+                    <div class="card-body">
+                        <h3>
+                            <li>автор: Дэниел Кейс</li>
+                            <li>жанр: научная фантастика</li>
+                        </h3>
+                        <p></p>
+                        <p class="card-meta"></p>
+                        <a href="post_2.html" class="card-btn">Доп. информация</a>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="images/item3.jpg" alt="Описание 3">
+                    <div class="card-body">
+                        <h3>
+                            <li>автор: И. С. Тургенев</li>
+                            <li>жанр: роман</li>
+                        </h3>
+                        <p></p>
+                        <p class="card-meta"></p>
+                        <a href="post_3.html" class="card-btn">Доп. информация</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <!-- Колонки по ТЗ: адрес, часы, соцсети и т.д. -->
+            <div class="footer-col">
+                <h3>Рекомендации по жанру "Роман"</h3>
+                <p>
+                    <li>«Евгений Онегин» от А. С. Пушкин</li>
+                    <li>«Мастер и Маргарита» от М. А. Булгаков</li>
+                </p>
+            </div>
+            <div class="footer-col">
+                <h3>Рекомендации по жанру "Научная фантастика"</h3>
+                <p>
+                    <li>«451 градус по Фаренгейту» от Рэя Бредбери</li>
+                </p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <small>&copy; 2026. Все права защищены.</small>
+        </div>
+    </footer>
+
+</body>
+
+</html>
+
+
+<!-- СТРАНИЦЫ
+[+ ] index.html - главная страница с тремя карточками
+[ +] item1.html, item2.html, item3.html - страницы карточек
+[ +-] На каждой странице есть шапка с меню и подвал 
+[ +-] Ссылки «Подробнее» ведут на правильные страницы
+[ +] Кнопка «Назад» на каждой странице карточки ведет на index.html
+
+
+ШАПКА И МЕНЮ
+[+ ] Логотип отображается и кликабелен
+[ +] Пункты меню соответствуют ТЗ
+[ +] Hover-эффект на пунктах меню работает
+[ +] Класс active стоит на нужном пункте на каждой странице
+
+
+КАРТОЧКИ
+[+ ] У каждой карточки есть картинка, название, описание и дополнительное поле из ТЗ
+[ +] Картинки загружаются (проверь пути к файлам)
+[+ ] Hover-эффект на карточках работает
+
+
+СТРАНИЦЫ КАРТОЧЕК
+[ +] Есть заголовок, большая картинка и текст
+[ -] Текст соответствует теме и ТЗ
+
+
+ДИЗАЙН
+[+ ] Цвета взяты из выбранной палитры
+[ +] Шрифт из Google Fonts подключен и отображается
+[ +] Страница выглядит аккуратно - ничего не съехало -->
